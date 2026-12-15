@@ -433,11 +433,74 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:933810000000",
+                "title": "USN-9338-1 -- Haml vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:933810000000",
+                "title": "USN-9338-1 -- Haml vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:933810000000",
+                "title": "USN-9338-1 -- Haml vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:933810000000",
+                "title": "USN-9338-1 -- Haml vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:933810000000",
+                "title": "USN-9338-1 -- Haml vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:933810000000",
+                "title": "USN-9338-1 -- Haml vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:933810000000",
+                "title": "USN-9338-1 -- Haml vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:933810000000",
+                "title": "USN-9338-1 -- Haml vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2019-11-09",
                 "def_id": "debian",
                 "title": "Debian email list",
                 "type": "debian",
                 "url": "https://lists.debian.org/debian-lts-announce/"
+            },
+            {
+                "date": "2026-12-01",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2017-16808": [
@@ -6878,13 +6941,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -6895,6 +6951,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -6927,13 +6990,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -6944,6 +7000,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -7011,9 +7074,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -7025,9 +7088,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -7060,13 +7123,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -7077,6 +7133,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -7109,13 +7172,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -7126,6 +7182,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -11301,11 +11364,88 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-buster.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:968610000000",
+                "title": "USN-9686-1 -- Slurm vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:968610000000",
+                "title": "USN-9686-1 -- Slurm vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:968610000000",
+                "title": "USN-9686-1 -- Slurm vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.trusty:def:968610000000",
+                "title": "USN-9686-1 -- Slurm vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.trusty.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:968610000000",
+                "title": "USN-9686-1 -- Slurm vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:968610000000",
+                "title": "USN-9686-1 -- Slurm vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:968610000000",
+                "title": "USN-9686-1 -- Slurm vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:968610000000",
+                "title": "USN-9686-1 -- Slurm vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.trusty:def:968610000000",
+                "title": "USN-9686-1 -- Slurm vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.trusty.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:968610000000",
+                "title": "USN-9686-1 -- Slurm vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2019-11-18",
                 "def_id": "debian",
                 "title": "Debian email list",
                 "type": "debian",
                 "url": "https://lists.debian.org/debian-lts-announce/"
+            },
+            {
+                "date": "2026-12-07",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2019-12975": [
@@ -34304,6 +34444,20 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_xenial:def:449910000000",
                 "title": "USN-4499-1 -- MilkyTracker vulnerabilities",
@@ -34316,6 +34470,20 @@
                 "title": "USN-4499-1 -- MilkyTracker vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -34397,6 +34565,20 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_xenial:def:449910000000",
                 "title": "USN-4499-1 -- MilkyTracker vulnerabilities",
@@ -34409,6 +34591,20 @@
                 "title": "USN-4499-1 -- MilkyTracker vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -34490,6 +34686,20 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_xenial:def:449910000000",
                 "title": "USN-4499-1 -- MilkyTracker vulnerabilities",
@@ -34502,6 +34712,20 @@
                 "title": "USN-4499-1 -- MilkyTracker vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:941010000000",
+                "title": "USN-9410-1 -- MilkyTracker vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -34872,6 +35096,62 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:973210000000",
+                "title": "USN-9732-1 -- 389 Directory Server vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:973210000000",
+                "title": "USN-9732-1 -- 389 Directory Server vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:973210000000",
+                "title": "USN-9732-1 -- 389 Directory Server vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:973210000000",
+                "title": "USN-9732-1 -- 389 Directory Server vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:973210000000",
+                "title": "USN-9732-1 -- 389 Directory Server vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:973210000000",
+                "title": "USN-9732-1 -- 389 Directory Server vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:973210000000",
+                "title": "USN-9732-1 -- 389 Directory Server vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:973210000000",
+                "title": "USN-9732-1 -- 389 Directory Server vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2019-11-14",
                 "def_id": "oval:com.oracle.elsa:def:20193401",
                 "title": "ELSA-2019-3401:  389-ds:1.4 security, bug fix, and enhancement update (IMPORTANT)",
@@ -35164,6 +35444,13 @@
                 "title": "Debian email list",
                 "type": "debian",
                 "url": "https://lists.debian.org/debian-lts-announce/"
+            },
+            {
+                "date": "2026-12-08",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2019-14833": [
@@ -36088,6 +36375,62 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:974210000000",
+                "title": "USN-9742-1 -- mod_auth_openidc vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:974210000000",
+                "title": "USN-9742-1 -- mod_auth_openidc vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:974210000000",
+                "title": "USN-9742-1 -- mod_auth_openidc vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:974210000000",
+                "title": "USN-9742-1 -- mod_auth_openidc vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:974210000000",
+                "title": "USN-9742-1 -- mod_auth_openidc vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:974210000000",
+                "title": "USN-9742-1 -- mod_auth_openidc vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:974210000000",
+                "title": "USN-9742-1 -- mod_auth_openidc vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:974210000000",
+                "title": "USN-9742-1 -- mod_auth_openidc vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2020-10-06",
                 "def_id": "oval:com.oracle.elsa:def:20203970",
                 "title": "ELSA-2020-3970:  mod_auth_openidc security update (LOW)",
@@ -36296,6 +36639,13 @@
                 "title": "Debian email list",
                 "type": "debian",
                 "url": "https://lists.debian.org/debian-lts-announce/"
+            },
+            {
+                "date": "2026-12-08",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2019-14859": [
@@ -39316,6 +39666,20 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:951010000000",
+                "title": "USN-9510-1 -- Loofah vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:951010000000",
+                "title": "USN-9510-1 -- Loofah vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_xenial:def:449810000000",
                 "title": "USN-4498-1 -- Loofah vulnerability",
@@ -39328,6 +39692,20 @@
                 "title": "USN-4498-1 -- Loofah vulnerability",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:951010000000",
+                "title": "USN-9510-1 -- Loofah vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:951010000000",
+                "title": "USN-9510-1 -- Loofah vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -42448,78 +42826,6 @@
                 "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
-        "CVE-2019-16910": [
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:210912423602577539642770201536757551215",
-                "title": "CVE-2019-16910 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-bookworm.xml.bz2"
-            },
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:210912423602577539642770201536757551215",
-                "title": "CVE-2019-16910 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
-            },
-            {
-                "date": "2019-11-18",
-                "def_id": "oval:org.altlinux.errata:def:20193152",
-                "title": "ALT-PU-2019-3152: package `mbedtls` update to version 2.16.3-alt2",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
-                "date": "2019-11-02",
-                "def_id": "oval:org.altlinux.errata:def:20193076",
-                "title": "ALT-PU-2019-3076: package `mbedtls` update to version 2.16.3-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
-                "date": "2019-11-02",
-                "def_id": "oval:org.altlinux.errata:def:20193076",
-                "title": "ALT-PU-2019-3076: package `mbedtls` update to version 2.16.3-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
-                "date": "2019-11-18",
-                "def_id": "oval:org.altlinux.errata:def:20193152",
-                "title": "ALT-PU-2019-3152: package `mbedtls` update to version 2.16.3-alt2",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c9f2?one_file=true"
-            },
-            {
-                "date": "2019-11-02",
-                "def_id": "oval:org.altlinux.errata:def:20193076",
-                "title": "ALT-PU-2019-3076: package `mbedtls` update to version 2.16.3-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
-            },
-            {
-                "date": "2019-11-02",
-                "def_id": "oval:org.altlinux.errata:def:20193076",
-                "title": "ALT-PU-2019-3076: package `mbedtls` update to version 2.16.3-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
-                "date": "2019-11-02",
-                "def_id": "oval:org.altlinux.errata:def:20193076",
-                "title": "ALT-PU-2019-3076: package `mbedtls` update to version 2.16.3-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
-                "date": "2022-12-26",
-                "def_id": "debian",
-                "title": "Debian email list",
-                "type": "debian",
-                "url": "https://lists.debian.org/debian-lts-announce/"
-            }
-        ],
         "CVE-2019-17000": [
             {
                 "date": "2026-07-30",
@@ -43128,13 +43434,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -43145,6 +43444,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -43177,13 +43483,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -43194,6 +43493,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -43261,9 +43567,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -43275,9 +43581,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -43310,13 +43616,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -43327,6 +43626,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -43359,13 +43665,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -43376,6 +43675,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -43949,13 +44255,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -43966,6 +44265,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -43998,13 +44304,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -44015,6 +44314,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -44082,9 +44388,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -44096,9 +44402,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -44131,13 +44437,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -44148,6 +44447,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -44180,13 +44486,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -44197,6 +44496,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -44720,11 +45026,39 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:924810000000",
+                "title": "USN-9248-1 -- libssh2 vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:924810000000",
+                "title": "USN-9248-1 -- libssh2 vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:924810000000",
+                "title": "USN-9248-1 -- libssh2 vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_xenial:def:530810000000",
                 "title": "USN-5308-1 -- libssh2 vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:924810000000",
+                "title": "USN-9248-1 -- libssh2 vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.focal.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -44734,11 +45068,39 @@
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:924810000000",
+                "title": "USN-9248-1 -- libssh2 vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:924810000000",
+                "title": "USN-9248-1 -- libssh2 vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:924810000000",
+                "title": "USN-9248-1 -- libssh2 vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_xenial:def:530810000000",
                 "title": "USN-5308-1 -- libssh2 vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:924810000000",
+                "title": "USN-9248-1 -- libssh2 vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.focal.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -46372,6 +46734,62 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:967310000000",
+                "title": "USN-9673-1 -- ProFTPD vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:967310000000",
+                "title": "USN-9673-1 -- ProFTPD vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:967310000000",
+                "title": "USN-9673-1 -- ProFTPD vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:967310000000",
+                "title": "USN-9673-1 -- ProFTPD vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:967310000000",
+                "title": "USN-9673-1 -- ProFTPD vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:967310000000",
+                "title": "USN-9673-1 -- ProFTPD vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:967310000000",
+                "title": "USN-9673-1 -- ProFTPD vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:967310000000",
+                "title": "USN-9673-1 -- ProFTPD vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2020-10-09",
                 "def_id": "oval:org.altlinux.errata:def:20202992",
                 "title": "ALT-PU-2020-2992: package `proftpd` update to version 1.3.6-alt0.4.ga73dbfe3b",
@@ -46440,6 +46858,13 @@
                 "title": "Debian email list",
                 "type": "debian",
                 "url": "https://lists.debian.org/debian-lts-announce/"
+            },
+            {
+                "date": "2026-12-07",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2019-18218": [
@@ -48905,16 +49330,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -49059,16 +49484,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -49706,16 +50131,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -49860,16 +50285,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -50641,16 +51066,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -50795,16 +51220,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -51294,16 +51719,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -51448,16 +51873,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -51942,16 +52367,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -52096,16 +52521,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -52497,16 +52922,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -52632,16 +53057,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -52786,16 +53211,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -54328,16 +54753,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -54482,16 +54907,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -54897,16 +55322,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -55051,16 +55476,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -55424,16 +55849,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -55657,13 +56082,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -55674,6 +56092,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -55706,13 +56131,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -55723,6 +56141,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -55790,9 +56215,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -55804,9 +56229,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -55839,13 +56264,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -55856,6 +56274,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -55888,13 +56313,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -55905,6 +56323,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             }
@@ -56135,16 +56560,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -56289,16 +56714,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -56739,13 +57164,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -56756,6 +57174,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -56788,13 +57213,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -56805,6 +57223,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -56872,9 +57297,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -56886,9 +57311,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -56921,13 +57346,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -56938,6 +57356,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -56970,13 +57395,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -56987,6 +57405,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -57238,13 +57663,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -57255,6 +57673,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -57287,13 +57712,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -57304,6 +57722,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -57371,9 +57796,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -57385,9 +57810,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -57420,13 +57845,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -57437,6 +57855,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -57469,13 +57894,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -57486,6 +57904,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -57667,23 +58092,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-03-22",
-                "def_id": "oval:org.altlinux.errata:def:20211531",
-                "title": "ALT-PU-2021-1531: package `kernel-image-old-def` update to version 4.19.182-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2020-04-13",
                 "def_id": "oval:org.altlinux.errata:def:20201714",
                 "title": "ALT-PU-2020-1714: package `kernel-image-mp` update to version 5.5.16-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -57695,9 +58106,23 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-07-23",
                 "def_id": "oval:org.altlinux.errata:def:20202433",
                 "title": "ALT-PU-2020-2433: package `kernel-image-rpi-def` update to version 5.4.51-alt2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
+                "date": "2021-03-22",
+                "def_id": "oval:org.altlinux.errata:def:20211531",
+                "title": "ALT-PU-2021-1531: package `kernel-image-old-def` update to version 4.19.182-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -57870,16 +58295,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -58376,16 +58801,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -58530,16 +58955,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -59043,16 +59468,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -59197,16 +59622,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -59705,13 +60130,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -59722,6 +60140,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -59754,13 +60179,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -59771,6 +60189,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -59838,9 +60263,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -59852,9 +60277,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -59887,13 +60312,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
@@ -59904,6 +60322,13 @@
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -59936,13 +60361,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2020-04-23",
-                "def_id": "oval:org.altlinux.errata:def:20204285",
-                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
                 "date": "2020-03-04",
                 "def_id": "oval:org.altlinux.errata:def:20201421",
                 "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
@@ -59953,6 +60371,13 @@
                 "date": "2020-07-20",
                 "def_id": "oval:org.altlinux.errata:def:20202410",
                 "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2020-04-23",
+                "def_id": "oval:org.altlinux.errata:def:20204285",
+                "title": "ALT-PU-2020-4285: package `kernel-image-xenomai` update to version 4.19.114-alt1.cip24.12",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -60120,16 +60545,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -60274,16 +60699,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -60882,16 +61307,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -61036,16 +61461,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -61213,16 +61638,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -61367,16 +61792,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -61810,16 +62235,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -61964,16 +62389,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -62260,16 +62685,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -62414,16 +62839,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -63074,16 +63499,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -63228,16 +63653,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -63993,16 +64418,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -64147,16 +64572,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -64415,16 +64840,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -64667,16 +65092,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -65805,16 +66230,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-17",
-                "def_id": "oval:org.altlinux.errata:def:20201501",
-                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
+                "date": "2020-03-11",
+                "def_id": "oval:org.altlinux.errata:def:20201450",
+                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-03-11",
-                "def_id": "oval:org.altlinux.errata:def:20201450",
-                "title": "ALT-PU-2020-1450: package `kernel-image-rpi-un` update to version 5.5.5-alt0.3",
+                "date": "2020-03-17",
+                "def_id": "oval:org.altlinux.errata:def:20201501",
+                "title": "ALT-PU-2020-1501: package `kernel-image-std-def` update to version 5.4.25-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -65959,16 +66384,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-07-20",
-                "def_id": "oval:org.altlinux.errata:def:20202410",
-                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
+                "date": "2020-03-04",
+                "def_id": "oval:org.altlinux.errata:def:20201421",
+                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2020-03-04",
-                "def_id": "oval:org.altlinux.errata:def:20201421",
-                "title": "ALT-PU-2020-1421: package `kernel-image-rpi-un` update to version 5.5.5-alt0.2",
+                "date": "2020-07-20",
+                "def_id": "oval:org.altlinux.errata:def:20202410",
+                "title": "ALT-PU-2020-2410: package `kernel-image-rpi-def` update to version 5.4.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -78592,6 +79017,13 @@
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.focal.usn.oval.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.trusty:def:964010000000",
+                "title": "USN-9640-1 -- nfs-utils vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.trusty.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.xenial:def:440010000000",
                 "title": "USN-4400-1 -- nfs-utils vulnerability",
@@ -78632,6 +79064,13 @@
                 "title": "USN-4400-1 -- nfs-utils vulnerability",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.trusty:def:964010000000",
+                "title": "USN-9640-1 -- nfs-utils vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.trusty.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -93967,16 +94406,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-08-16",
-                "def_id": "oval:org.altlinux.errata:def:202417922",
-                "title": "ALT-PU-2024-17922: package `kernel-image-pine` update to version 6.10.5-alt1",
+                "date": "2024-09-12",
+                "def_id": "oval:org.altlinux.errata:def:202411863",
+                "title": "ALT-PU-2024-11863: package `kernel-image-std-def` update to version 6.1.107-alt0.p11.1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-09-12",
-                "def_id": "oval:org.altlinux.errata:def:202411863",
-                "title": "ALT-PU-2024-11863: package `kernel-image-std-def` update to version 6.1.107-alt0.p11.1",
+                "date": "2024-08-16",
+                "def_id": "oval:org.altlinux.errata:def:202417922",
+                "title": "ALT-PU-2024-17922: package `kernel-image-pine` update to version 6.10.5-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -94051,13 +94490,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-08-16",
-                "def_id": "oval:org.altlinux.errata:def:202418218",
-                "title": "ALT-PU-2024-18218: package `kernel-image-pine` update to version 6.10.5-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
                 "date": "2024-08-17",
                 "def_id": "oval:org.altlinux.errata:def:202418264",
                 "title": "ALT-PU-2024-18264: package `kernel-image-rt` update to version 6.1.105-alt1.rt38",
@@ -94072,16 +94504,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-09-10",
-                "def_id": "oval:org.altlinux.errata:def:202412399",
-                "title": "ALT-PU-2024-12399: package `kernel-image-mp` update to version 6.10.8-alt1",
+                "date": "2024-08-15",
+                "def_id": "oval:org.altlinux.errata:def:202418383",
+                "title": "ALT-PU-2024-18383: package `kernel-image-std-def` update to version 6.1.105-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-08-15",
-                "def_id": "oval:org.altlinux.errata:def:202418383",
-                "title": "ALT-PU-2024-18383: package `kernel-image-std-def` update to version 6.1.105-alt1",
+                "date": "2024-10-08",
+                "def_id": "oval:org.altlinux.errata:def:202413590",
+                "title": "ALT-PU-2024-13590: package `kernel-image-rpi-un` update to version 6.6.51-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -94093,9 +94525,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-10-08",
-                "def_id": "oval:org.altlinux.errata:def:202413590",
-                "title": "ALT-PU-2024-13590: package `kernel-image-rpi-un` update to version 6.6.51-alt1",
+                "date": "2024-08-16",
+                "def_id": "oval:org.altlinux.errata:def:202418218",
+                "title": "ALT-PU-2024-18218: package `kernel-image-pine` update to version 6.10.5-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2024-09-10",
+                "def_id": "oval:org.altlinux.errata:def:202412399",
+                "title": "ALT-PU-2024-12399: package `kernel-image-mp` update to version 6.10.8-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },

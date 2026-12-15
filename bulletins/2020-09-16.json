@@ -119,11 +119,46 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-bookworm.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:966010000000",
+                "title": "USN-9660-1 -- Kronolith vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:966010000000",
+                "title": "USN-9660-1 -- Kronolith vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:966010000000",
+                "title": "USN-9660-1 -- Kronolith vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:966010000000",
+                "title": "USN-9660-1 -- Kronolith vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2020-08-29",
                 "def_id": "debian",
                 "title": "Debian email list",
                 "type": "debian",
                 "url": "https://lists.debian.org/debian-lts-announce/"
+            },
+            {
+                "date": "2026-12-07",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2017-8872": [
@@ -778,13 +813,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2020-12-07",
                 "def_id": "oval:org.altlinux.errata:def:20203454",
                 "title": "ALT-PU-2020-3454: package `kernel-image-rt` update to version 4.19.160-alt1.rt69",
@@ -802,6 +830,13 @@
                 "date": "2021-03-22",
                 "def_id": "oval:org.altlinux.errata:def:20211531",
                 "title": "ALT-PU-2021-1531: package `kernel-image-old-def` update to version 4.19.182-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -1538,11 +1573,102 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:926510000000",
+                "title": "USN-9265-1 -- ROS actionlib vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2020-08-30",
                 "def_id": "debian",
                 "title": "Debian email list",
                 "type": "debian",
                 "url": "https://lists.debian.org/debian-lts-announce/"
+            },
+            {
+                "date": "2026-11-30",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2020-1045": [
@@ -2167,13 +2293,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -2188,6 +2307,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-26",
                 "def_id": "oval:org.altlinux.errata:def:20202688",
                 "title": "ALT-PU-2020-2688: package `kernel-image-mp` update to version 5.8.4-alt1",
@@ -2223,16 +2349,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -2272,16 +2398,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -2328,16 +2454,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -2377,16 +2503,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -2426,16 +2552,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -2470,11 +2596,74 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:922810000000",
+                "title": "USN-9228-1 -- Bacula vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:922810000000",
+                "title": "USN-9228-1 -- Bacula vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:922810000000",
+                "title": "USN-9228-1 -- Bacula vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:922810000000",
+                "title": "USN-9228-1 -- Bacula vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:922810000000",
+                "title": "USN-9228-1 -- Bacula vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:922810000000",
+                "title": "USN-9228-1 -- Bacula vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:922810000000",
+                "title": "USN-9228-1 -- Bacula vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:922810000000",
+                "title": "USN-9228-1 -- Bacula vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2020-08-29",
                 "def_id": "debian",
                 "title": "Debian email list",
                 "type": "debian",
                 "url": "https://lists.debian.org/debian-lts-announce/"
+            },
+            {
+                "date": "2026-11-30",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2020-11612": [
@@ -3534,6 +3723,62 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2020-09-01",
                 "def_id": "oval:com.redhat.rhsa:def:20203600",
                 "title": "RHSA-2020:3600: Ansible security and bug fix update (2.8.15) (Important)",
@@ -3595,6 +3840,13 @@
                 "title": "ALT-PU-2020-2923: package `ansible` update to version 2.9.13-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2026-12-08",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2020-14331": [
@@ -4145,13 +4397,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -4166,6 +4411,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-24",
                 "def_id": "oval:org.altlinux.errata:def:20202659",
                 "title": "ALT-PU-2020-2659: package `kernel-image-std-debug` update to version 5.4.60-alt1",
@@ -4222,16 +4474,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -4292,16 +4544,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -4376,16 +4628,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -4446,16 +4698,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -4516,16 +4768,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -4686,6 +4938,34 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2020-09-01",
                 "def_id": "oval:com.redhat.rhsa:def:20203600",
                 "title": "RHSA-2020:3600: Ansible security and bug fix update (2.8.15) (Important)",
@@ -4747,6 +5027,13 @@
                 "title": "ALT-PU-2020-2923: package `ansible` update to version 2.9.13-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2026-12-08",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2020-14345": [
@@ -8507,6 +8794,90 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:973310000000",
+                "title": "USN-9733-1 -- Ansible vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2020-09-01",
                 "def_id": "oval:com.redhat.rhsa:def:20203600",
                 "title": "RHSA-2020:3600: Ansible security and bug fix update (2.8.15) (Important)",
@@ -8596,6 +8967,13 @@
                 "title": "ALT-PU-2020-2923: package `ansible` update to version 2.9.13-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2026-12-08",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2020-14367": [
@@ -9663,9 +10041,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "date": "2020-12-07",
+                "def_id": "oval:org.altlinux.errata:def:20203454",
+                "title": "ALT-PU-2020-3454: package `kernel-image-rt` update to version 4.19.160-alt1.rt69",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -9677,16 +10055,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2020-12-07",
-                "def_id": "oval:org.altlinux.errata:def:20203454",
-                "title": "ALT-PU-2020-3454: package `kernel-image-rt` update to version 4.19.160-alt1.rt69",
+                "date": "2021-03-22",
+                "def_id": "oval:org.altlinux.errata:def:20211531",
+                "title": "ALT-PU-2021-1531: package `kernel-image-old-def` update to version 4.19.182-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-03-22",
-                "def_id": "oval:org.altlinux.errata:def:20211531",
-                "title": "ALT-PU-2021-1531: package `kernel-image-old-def` update to version 4.19.182-alt1",
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -11051,6 +11429,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
+                "date": "2026-12-07",
+                "def_id": "oval:org.altlinux.errata:def:202624337",
+                "title": "ALT-PU-2026-24337: package `zeromq` update to version 4.3.4-alt3",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c9f2?one_file=true"
+            },
+            {
                 "date": "2025-08-11",
                 "def_id": "oval:org.altlinux.errata:def:20259862",
                 "title": "ALT-PU-2025-9862: package `zeromq` update to version 4.3.4-alt3",
@@ -11468,13 +11853,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -11489,6 +11867,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-26",
                 "def_id": "oval:org.altlinux.errata:def:20202688",
                 "title": "ALT-PU-2020-2688: package `kernel-image-mp` update to version 5.8.4-alt1",
@@ -11524,16 +11909,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -11573,16 +11958,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -11629,16 +12014,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -11678,16 +12063,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -11727,16 +12112,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -14359,78 +14744,6 @@
                 "title": "ALT-PU-2020-3144: package `chromium-gost` update to version 86.0.4240.111-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            }
-        ],
-        "CVE-2020-16150": [
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:38805444802623920286688752548056898257",
-                "title": "CVE-2020-16150 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-bookworm.xml.bz2"
-            },
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:38805444802623920286688752548056898257",
-                "title": "CVE-2020-16150 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
-            },
-            {
-                "date": "2021-07-14",
-                "def_id": "oval:org.altlinux.errata:def:20212234",
-                "title": "ALT-PU-2021-2234: package `mbedtls` update to version 2.27.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
-                "date": "2025-08-21",
-                "def_id": "oval:org.altlinux.errata:def:202510462",
-                "title": "ALT-PU-2025-10462: package `mbedtls` update to version 2.28.10-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c9f2?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
-                "date": "2022-12-26",
-                "def_id": "debian",
-                "title": "Debian email list",
-                "type": "debian",
-                "url": "https://lists.debian.org/debian-lts-announce/"
             }
         ],
         "CVE-2020-16269": [
@@ -30866,13 +31179,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -30887,6 +31193,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-09-10",
                 "def_id": "oval:org.altlinux.errata:def:20202757",
                 "title": "ALT-PU-2020-2757: package `kernel-image-mp` update to version 5.8.8-alt1",
@@ -30922,16 +31235,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -30971,16 +31284,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -31027,16 +31340,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -31076,16 +31389,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -31125,16 +31438,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -31827,13 +32140,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -31848,6 +32154,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-26",
                 "def_id": "oval:org.altlinux.errata:def:20202688",
                 "title": "ALT-PU-2020-2688: package `kernel-image-mp` update to version 5.8.4-alt1",
@@ -31883,16 +32196,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -31932,16 +32245,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -31988,16 +32301,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -32037,16 +32350,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -32086,16 +32399,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -32356,16 +32669,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "date": "2021-01-20",
+                "def_id": "oval:org.altlinux.errata:def:20211083",
+                "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-20",
-                "def_id": "oval:org.altlinux.errata:def:20211083",
-                "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -32988,13 +33301,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -33009,6 +33315,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-09-16",
                 "def_id": "oval:org.altlinux.errata:def:20202827",
                 "title": "ALT-PU-2020-2827: package `kernel-image-un-def` update to version 5.8.9-alt1",
@@ -33044,16 +33357,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -33093,16 +33406,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -33149,16 +33462,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -33198,16 +33511,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -33247,16 +33560,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -33837,13 +34150,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -33858,6 +34164,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-09-10",
                 "def_id": "oval:org.altlinux.errata:def:20202757",
                 "title": "ALT-PU-2020-2757: package `kernel-image-mp` update to version 5.8.8-alt1",
@@ -33893,16 +34206,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -33942,16 +34255,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -33998,16 +34311,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -34047,16 +34360,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -34096,16 +34409,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -34506,13 +34819,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -34527,6 +34833,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-26",
                 "def_id": "oval:org.altlinux.errata:def:20202688",
                 "title": "ALT-PU-2020-2688: package `kernel-image-mp` update to version 5.8.4-alt1",
@@ -34562,16 +34875,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -34611,16 +34924,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -34667,16 +34980,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -34716,16 +35029,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -34765,16 +35078,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -35007,13 +35320,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -35028,6 +35334,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-26",
                 "def_id": "oval:org.altlinux.errata:def:20202688",
                 "title": "ALT-PU-2020-2688: package `kernel-image-mp` update to version 5.8.4-alt1",
@@ -35063,16 +35376,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -35112,16 +35425,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -35168,16 +35481,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -35217,16 +35530,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -35266,16 +35579,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -35438,13 +35751,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -35459,6 +35765,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-26",
                 "def_id": "oval:org.altlinux.errata:def:20202688",
                 "title": "ALT-PU-2020-2688: package `kernel-image-mp` update to version 5.8.4-alt1",
@@ -35494,16 +35807,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -35543,16 +35856,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -35599,16 +35912,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -35648,16 +35961,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -35697,16 +36010,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -35930,13 +36243,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -35951,6 +36257,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-26",
                 "def_id": "oval:org.altlinux.errata:def:20202688",
                 "title": "ALT-PU-2020-2688: package `kernel-image-mp` update to version 5.8.4-alt1",
@@ -35986,16 +36299,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -36035,16 +36348,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -36091,16 +36404,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -36140,16 +36453,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -36189,306 +36502,18 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
                 "date": "2021-05-28",
                 "def_id": "oval:org.altlinux.errata:def:20211870",
                 "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            }
-        ],
-        "CVE-2020-36424": [
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:97307602690182834057726694305430715766",
-                "title": "CVE-2020-36424 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-bookworm.xml.bz2"
             },
             {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:97307602690182834057726694305430715766",
-                "title": "CVE-2020-36424 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
-            },
-            {
-                "date": "2021-07-14",
-                "def_id": "oval:org.altlinux.errata:def:20212234",
-                "title": "ALT-PU-2021-2234: package `mbedtls` update to version 2.27.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
-                "date": "2025-08-21",
-                "def_id": "oval:org.altlinux.errata:def:202510462",
-                "title": "ALT-PU-2025-10462: package `mbedtls` update to version 2.28.10-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c9f2?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
-                "date": "2022-12-26",
-                "def_id": "debian",
-                "title": "Debian email list",
-                "type": "debian",
-                "url": "https://lists.debian.org/debian-lts-announce/"
-            }
-        ],
-        "CVE-2020-36425": [
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:127471211463639083709232963349892462073",
-                "title": "CVE-2020-36425 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-bookworm.xml.bz2"
-            },
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:127471211463639083709232963349892462073",
-                "title": "CVE-2020-36425 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
-            },
-            {
-                "date": "2021-07-14",
-                "def_id": "oval:org.altlinux.errata:def:20212234",
-                "title": "ALT-PU-2021-2234: package `mbedtls` update to version 2.27.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
-                "date": "2025-08-21",
-                "def_id": "oval:org.altlinux.errata:def:202510462",
-                "title": "ALT-PU-2025-10462: package `mbedtls` update to version 2.28.10-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c9f2?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
-                "date": "2022-12-26",
-                "def_id": "debian",
-                "title": "Debian email list",
-                "type": "debian",
-                "url": "https://lists.debian.org/debian-lts-announce/"
-            }
-        ],
-        "CVE-2020-36426": [
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:304377717318665503815775408671594390672",
-                "title": "CVE-2020-36426 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-bookworm.xml.bz2"
-            },
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:304377717318665503815775408671594390672",
-                "title": "CVE-2020-36426 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
-            },
-            {
-                "date": "2021-07-14",
-                "def_id": "oval:org.altlinux.errata:def:20212234",
-                "title": "ALT-PU-2021-2234: package `mbedtls` update to version 2.27.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
-                "date": "2025-08-21",
-                "def_id": "oval:org.altlinux.errata:def:202510462",
-                "title": "ALT-PU-2025-10462: package `mbedtls` update to version 2.28.10-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c9f2?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
-                "date": "2022-12-26",
-                "def_id": "debian",
-                "title": "Debian email list",
-                "type": "debian",
-                "url": "https://lists.debian.org/debian-lts-announce/"
-            }
-        ],
-        "CVE-2020-36476": [
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:129396359066654646604059763342102496904",
-                "title": "CVE-2020-36476 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-bookworm.xml.bz2"
-            },
-            {
-                "date": "2024-05-15",
-                "def_id": "oval:org.debian:def:129396359066654646604059763342102496904",
-                "title": "CVE-2020-36476 mbedtls",
-                "type": "debian",
-                "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
-            },
-            {
-                "date": "2021-07-14",
-                "def_id": "oval:org.altlinux.errata:def:20212234",
-                "title": "ALT-PU-2021-2234: package `mbedtls` update to version 2.27.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
-                "date": "2025-08-21",
-                "def_id": "oval:org.altlinux.errata:def:202510462",
-                "title": "ALT-PU-2025-10462: package `mbedtls` update to version 2.28.10-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c9f2?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
-                "date": "2020-09-02",
-                "def_id": "oval:org.altlinux.errata:def:20202711",
-                "title": "ALT-PU-2020-2711: package `mbedtls` update to version 2.24.0-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
-            },
-            {
-                "date": "2021-11-23",
-                "def_id": "debian",
-                "title": "Debian email list",
-                "type": "debian",
-                "url": "https://lists.debian.org/debian-lts-announce/"
             }
         ],
         "CVE-2020-36477": [
@@ -36831,13 +36856,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -36852,6 +36870,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-26",
                 "def_id": "oval:org.altlinux.errata:def:20202688",
                 "title": "ALT-PU-2020-2688: package `kernel-image-mp` update to version 5.8.4-alt1",
@@ -36887,16 +36912,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -36936,16 +36961,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -36992,16 +37017,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -37041,16 +37066,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -37090,16 +37115,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -38221,13 +38246,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -38242,6 +38260,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-09-10",
                 "def_id": "oval:org.altlinux.errata:def:20202757",
                 "title": "ALT-PU-2020-2757: package `kernel-image-mp` update to version 5.8.8-alt1",
@@ -38277,13 +38302,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
                 "date": "2021-05-28",
                 "def_id": "oval:org.altlinux.errata:def:20211870",
                 "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
@@ -38291,6 +38309,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
+            },
+            {
                 "date": "2020-09-10",
                 "def_id": "oval:org.altlinux.errata:def:20202757",
                 "title": "ALT-PU-2020-2757: package `kernel-image-mp` update to version 5.8.8-alt1",
@@ -38326,13 +38351,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
-            },
-            {
                 "date": "2021-05-28",
                 "def_id": "oval:org.altlinux.errata:def:20211870",
                 "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
@@ -38340,6 +38358,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
+            },
+            {
                 "date": "2020-09-10",
                 "def_id": "oval:org.altlinux.errata:def:20202757",
                 "title": "ALT-PU-2020-2757: package `kernel-image-mp` update to version 5.8.8-alt1",
@@ -38375,16 +38400,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -38424,16 +38449,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -38473,16 +38498,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             }
@@ -38510,16 +38535,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "date": "2021-01-20",
+                "def_id": "oval:org.altlinux.errata:def:20211083",
+                "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-20",
-                "def_id": "oval:org.altlinux.errata:def:20211083",
-                "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -76004,6 +76029,34 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-buster.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:974710000000",
+                "title": "USN-9747-1 -- Salt vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:974710000000",
+                "title": "USN-9747-1 -- Salt vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:974710000000",
+                "title": "USN-9747-1 -- Salt vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:974710000000",
+                "title": "USN-9747-1 -- Salt vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2020-08-27",
                 "def_id": "oval:org.altlinux.errata:def:20202697",
                 "title": "ALT-PU-2020-2697: package `salt` update to version 3001.1-alt1",
@@ -76065,6 +76118,13 @@
                 "title": "Debian email list",
                 "type": "debian",
                 "url": "https://lists.debian.org/debian-lts-announce/"
+            },
+            {
+                "date": "2026-12-08",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2021-22004": [
@@ -76635,13 +76695,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -76656,6 +76709,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-26",
                 "def_id": "oval:org.altlinux.errata:def:20202688",
                 "title": "ALT-PU-2020-2688: package `kernel-image-mp` update to version 5.8.4-alt1",
@@ -76691,16 +76751,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -76740,16 +76800,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -76796,16 +76856,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -76845,16 +76905,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -76894,16 +76954,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -77738,13 +77798,6 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
-            },
-            {
                 "date": "2021-01-20",
                 "def_id": "oval:org.altlinux.errata:def:20211083",
                 "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
@@ -77759,6 +77812,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
+            },
+            {
                 "date": "2020-08-26",
                 "def_id": "oval:org.altlinux.errata:def:20202688",
                 "title": "ALT-PU-2020-2688: package `kernel-image-mp` update to version 5.8.4-alt1",
@@ -77794,16 +77854,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -77843,16 +77903,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -77899,16 +77959,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -77948,16 +78008,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -77997,16 +78057,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -78685,9 +78745,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "date": "2022-07-01",
+                "def_id": "oval:org.altlinux.errata:def:20222158",
+                "title": "ALT-PU-2022-2158: package `kernel-image-un-def` update to version 5.10.127-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -78706,9 +78766,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2022-07-01",
-                "def_id": "oval:org.altlinux.errata:def:20222158",
-                "title": "ALT-PU-2022-2158: package `kernel-image-un-def` update to version 5.10.127-alt1",
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
@@ -78748,6 +78808,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
             {
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
+            },
+            {
                 "date": "2022-06-15",
                 "def_id": "oval:org.altlinux.errata:def:20222054",
                 "title": "ALT-PU-2022-2054: package `kernel-image-std-def` update to version 5.10.121-alt1",
@@ -78758,13 +78825,6 @@
                 "date": "2021-05-26",
                 "def_id": "oval:org.altlinux.errata:def:20211862",
                 "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -78804,16 +78864,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -78867,6 +78927,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
             {
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
+            },
+            {
                 "date": "2022-06-15",
                 "def_id": "oval:org.altlinux.errata:def:20222054",
                 "title": "ALT-PU-2022-2054: package `kernel-image-std-def` update to version 5.10.121-alt1",
@@ -78877,13 +78944,6 @@
                 "date": "2021-05-26",
                 "def_id": "oval:org.altlinux.errata:def:20211862",
                 "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
-            },
-            {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -78923,6 +78983,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
             {
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
+            },
+            {
                 "date": "2022-06-15",
                 "def_id": "oval:org.altlinux.errata:def:20222054",
                 "title": "ALT-PU-2022-2054: package `kernel-image-std-def` update to version 5.10.121-alt1",
@@ -78933,13 +79000,6 @@
                 "date": "2021-05-26",
                 "def_id": "oval:org.altlinux.errata:def:20211862",
                 "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
-            },
-            {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
             },
@@ -78979,16 +79039,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-26",
-                "def_id": "oval:org.altlinux.errata:def:20211862",
-                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
+                "date": "2021-05-28",
+                "def_id": "oval:org.altlinux.errata:def:20211870",
+                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2021-05-28",
-                "def_id": "oval:org.altlinux.errata:def:20211870",
-                "title": "ALT-PU-2021-1870: package `kernel-image-rt` update to version 5.10.35-alt1.rt39",
+                "date": "2021-05-26",
+                "def_id": "oval:org.altlinux.errata:def:20211862",
+                "title": "ALT-PU-2021-1862: package `kernel-image-rpi-def` update to version 5.10.36-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -79641,16 +79701,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-21",
-                "def_id": "oval:org.altlinux.errata:def:20211105",
-                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
+                "date": "2021-01-20",
+                "def_id": "oval:org.altlinux.errata:def:20211083",
+                "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
-                "date": "2021-01-20",
-                "def_id": "oval:org.altlinux.errata:def:20211083",
-                "title": "ALT-PU-2021-1083: package `kernel-image-un-def` update to version 5.10.7-alt1",
+                "date": "2021-01-21",
+                "def_id": "oval:org.altlinux.errata:def:20211105",
+                "title": "ALT-PU-2021-1105: package `kernel-image-rpi-un` update to version 5.10.7-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },

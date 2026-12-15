@@ -2122,6 +2122,85 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             }
         ],
+        "CVE-2022-46393": [
+            {
+                "date": "2024-05-15",
+                "def_id": "oval:org.debian:def:163156180199873706554327018483823448994",
+                "title": "CVE-2022-46393 mbedtls",
+                "type": "debian",
+                "url": "https://www.debian.org/security/oval/oval-definitions-bookworm.xml.bz2"
+            },
+            {
+                "date": "2024-05-15",
+                "def_id": "oval:org.debian:def:163156180199873706554327018483823448994",
+                "title": "CVE-2022-46393 mbedtls",
+                "type": "debian",
+                "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_jammy:def:928110000000",
+                "title": "USN-9281-1 -- Mbed TLS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.jammy:def:928110000000",
+                "title": "USN-9281-1 -- Mbed TLS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_jammy:def:928110000000",
+                "title": "USN-9281-1 -- Mbed TLS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.jammy:def:928110000000",
+                "title": "USN-9281-1 -- Mbed TLS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2024-07-29",
+                "def_id": "oval:redos:def:2520",
+                "title": "\u0423\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u044c mbedtls",
+                "type": "redos",
+                "url": "https://redos.red-soft.ru/support/secure/redos.xml"
+            },
+            {
+                "date": "2025-08-21",
+                "def_id": "oval:org.altlinux.errata:def:202510462",
+                "title": "ALT-PU-2025-10462: package `mbedtls` update to version 2.28.10-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c9f2?one_file=true"
+            },
+            {
+                "date": "2024-02-20",
+                "def_id": "oval:org.altlinux.errata:def:20242404",
+                "title": "ALT-PU-2024-2404: package `mbedtls` update to version 3.4.1-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
+            },
+            {
+                "date": "2023-10-20",
+                "def_id": "oval:org.altlinux.errata:def:20236298",
+                "title": "ALT-PU-2023-6298: package `mbedtls` update to version 3.4.1-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f2?one_file=true"
+            },
+            {
+                "date": "2026-12-01",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
+            }
+        ],
         "CVE-2022-50064": [
             {
                 "date": "2025-06-17",
@@ -5415,6 +5494,13 @@
                 "url": "https://security.almalinux.org/oval/org.almalinux.alsa-8.xml"
             },
             {
+                "date": "2026-12-11",
+                "def_id": "oval:com.redhat.rhsa:def:2026113740",
+                "title": "RHSA-2026:113740: kernel security update (Important)",
+                "type": "redhat",
+                "url": "https://security.access.redhat.com/data/oval/v2/RHEL8/rhel-8.6-aus.oval.xml.bz2"
+            },
+            {
                 "date": "2026-10-05",
                 "def_id": "oval:com.redhat.rhsa:def:202675746",
                 "title": "RHSA-2026:75746: kernel-rt security, bug fix, and enhancement update (Important)",
@@ -5427,6 +5513,20 @@
                 "title": "RHSA-2026:75747: kernel security, bug fix, and enhancement update (Important)",
                 "type": "redhat",
                 "url": "https://security.access.redhat.com/data/oval/v2/RHEL8/rhel-8.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-11",
+                "def_id": "oval:com.redhat.rhsa:def:2026113779",
+                "title": "RHSA-2026:113779: kernel-rt security, bug fix, and enhancement update (Important)",
+                "type": "redhat",
+                "url": "https://security.access.redhat.com/data/oval/v2/RHEL9/rhel-9.2-e4s.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-12",
+                "def_id": "oval:com.redhat.rhsa:def:2026113827",
+                "title": "RHSA-2026:113827: kernel security, bug fix, and enhancement update (Important)",
+                "type": "redhat",
+                "url": "https://security.access.redhat.com/data/oval/v2/RHEL9/rhel-9.2-e4s.oval.xml.bz2"
             },
             {
                 "date": "2023-11-07",
@@ -21571,16 +21671,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -22539,16 +22639,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -23619,16 +23719,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -25595,11 +25695,130 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_jammy:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.jammy:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_focal:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_jammy:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.focal:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.jammy:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:928610000000",
+                "title": "USN-9286-1 -- phpPgAdmin vulnerability",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2023-11-02",
                 "def_id": "debian",
                 "title": "Debian email list",
                 "type": "debian",
                 "url": "https://lists.debian.org/debian-lts-announce/"
+            },
+            {
+                "date": "2026-12-01",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2023-41259": [
@@ -27902,16 +28121,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -29031,16 +29250,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -29740,16 +29959,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -30077,11 +30296,32 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:964410000000",
+                "title": "USN-9644-1 -- NSS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:964410000000",
+                "title": "USN-9644-1 -- NSS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_focal:def:672710000000",
                 "title": "USN-6727-1 -- NSS vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:964410000000",
+                "title": "USN-9644-1 -- NSS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -30091,6 +30331,34 @@
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.focal.usn.oval.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.trusty:def:964410000000",
+                "title": "USN-9644-1 -- NSS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.trusty.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:964410000000",
+                "title": "USN-9644-1 -- NSS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:964410000000",
+                "title": "USN-9644-1 -- NSS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:964410000000",
+                "title": "USN-9644-1 -- NSS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_focal:def:672710000000",
                 "title": "USN-6727-1 -- NSS vulnerabilities",
@@ -30098,11 +30366,32 @@
                 "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_focal.usn.oval.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:964410000000",
+                "title": "USN-9644-1 -- NSS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.focal:def:672710000000",
                 "title": "USN-6727-1 -- NSS vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.focal.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.trusty:def:964410000000",
+                "title": "USN-9644-1 -- NSS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.trusty.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:964410000000",
+                "title": "USN-9644-1 -- NSS vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
             },
             {
                 "date": "2023-10-28",
@@ -32903,6 +33192,13 @@
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.realtime_jammy.usn.oval.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.trusty:def:974010000000",
+                "title": "USN-9740-1 -- GStreamer Bad Plugins vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.trusty.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.xenial:def:820510000000",
                 "title": "USN-8205-1 -- GStreamer Bad Plugins vulnerabilities",
@@ -32964,6 +33260,13 @@
                 "title": "USN-6526-1 -- GStreamer Bad Plugins vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.realtime_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.trusty:def:974010000000",
+                "title": "USN-9740-1 -- GStreamer Bad Plugins vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.trusty.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -37456,16 +37759,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -39783,16 +40086,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -42818,16 +43121,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -45395,16 +45698,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -48020,6 +48323,20 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_focal:def:722210000000",
                 "title": "USN-7222-1 -- BlueZ vulnerabilities",
@@ -48032,6 +48349,13 @@
                 "title": "USN-7222-1 -- BlueZ vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -48055,6 +48379,27 @@
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.realtime_jammy.usn.oval.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_focal:def:722210000000",
                 "title": "USN-7222-1 -- BlueZ vulnerabilities",
@@ -48067,6 +48412,13 @@
                 "title": "USN-7222-1 -- BlueZ vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -48088,6 +48440,13 @@
                 "title": "USN-7222-1 -- BlueZ vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.realtime_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
             },
             {
                 "date": "2024-11-14",
@@ -48218,6 +48577,20 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_focal:def:722210000000",
                 "title": "USN-7222-1 -- BlueZ vulnerabilities",
@@ -48230,6 +48603,13 @@
                 "title": "USN-7222-1 -- BlueZ vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -48253,6 +48633,27 @@
                 "url": "https://security-metadata.canonical.com/oval/com.ubuntu.realtime_jammy.usn.oval.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.xenial.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.bionic:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.bionic.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_bionic:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_bionic.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2026-07-30",
                 "def_id": "oval:com.ubuntu.fips-updates_focal:def:722210000000",
                 "title": "USN-7222-1 -- BlueZ vulnerabilities",
@@ -48265,6 +48666,13 @@
                 "title": "USN-7222-1 -- BlueZ vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_xenial:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_xenial.usn.oval.xml.bz2"
             },
             {
                 "date": "2026-07-30",
@@ -48286,6 +48694,13 @@
                 "title": "USN-7222-1 -- BlueZ vulnerabilities",
                 "type": "ubuntu",
                 "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.realtime_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.xenial:def:953910000000",
+                "title": "USN-9539-1 -- BlueZ vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.xenial.usn.oval.xml.bz2"
             },
             {
                 "date": "2024-11-14",
@@ -49928,16 +50343,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -50175,16 +50590,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -50471,16 +50886,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -51012,16 +51427,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -51322,16 +51737,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -51457,16 +51872,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -51585,16 +52000,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -51881,16 +52296,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -52044,16 +52459,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -52291,16 +52706,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -52433,16 +52848,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -52799,16 +53214,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -53179,16 +53594,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -53447,16 +53862,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -53589,16 +54004,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -53864,16 +54279,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -54362,6 +54777,174 @@
                 "url": "https://www.debian.org/security/oval/oval-definitions-trixie.xml.bz2"
             },
             {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_jammy:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_noble:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_noble:def:976910000000",
+                "title": "USN-9769-1 -- Linux kernel (Low Latency) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_noble:def:977010000000",
+                "title": "USN-9770-1 -- Linux kernel (NVIDIA) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.fips-updates_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.jammy:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.noble:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.noble:def:976910000000",
+                "title": "USN-9769-1 -- Linux kernel (Low Latency) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.noble:def:977010000000",
+                "title": "USN-9770-1 -- Linux kernel (NVIDIA) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.realtime_jammy:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.realtime_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.realtime_noble:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.realtime_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.realtime_noble:def:976910000000",
+                "title": "USN-9769-1 -- Linux kernel (Low Latency) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.realtime_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.realtime_noble:def:977010000000",
+                "title": "USN-9770-1 -- Linux kernel (NVIDIA) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/com.ubuntu.realtime_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_jammy:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_noble:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_noble:def:976910000000",
+                "title": "USN-9769-1 -- Linux kernel (Low Latency) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.fips-updates_noble:def:977010000000",
+                "title": "USN-9770-1 -- Linux kernel (NVIDIA) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.fips-updates_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.jammy:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.noble:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.noble:def:976910000000",
+                "title": "USN-9769-1 -- Linux kernel (Low Latency) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.noble:def:977010000000",
+                "title": "USN-9770-1 -- Linux kernel (NVIDIA) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.realtime_jammy:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.realtime_jammy.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.realtime_noble:def:976810000000",
+                "title": "USN-9768-1 -- Linux kernel vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.realtime_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.realtime_noble:def:976910000000",
+                "title": "USN-9769-1 -- Linux kernel (Low Latency) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.realtime_noble.usn.oval.xml.bz2"
+            },
+            {
+                "date": "2026-12-15",
+                "def_id": "oval:com.ubuntu.realtime_noble:def:977010000000",
+                "title": "USN-9770-1 -- Linux kernel (NVIDIA) vulnerabilities",
+                "type": "ubuntu",
+                "url": "https://security-metadata.canonical.com/oval/oci.com.ubuntu.realtime_noble.usn.oval.xml.bz2"
+            },
+            {
                 "date": "2024-11-25",
                 "def_id": "oval:redos:def:4953",
                 "title": "\u041c\u043d\u043e\u0436\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0435 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438 kernel-lt",
@@ -54486,6 +55069,13 @@
                 "title": "ALT-PU-2023-7838: package `kernel-image-mp` update to version 6.6.4-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
+            },
+            {
+                "date": "2026-12-10",
+                "def_id": "ubuntu",
+                "title": "Ubuntu email list",
+                "type": "ubuntu",
+                "url": "https://lists.ubuntu.com/archives/ubuntu-security-announce/"
             }
         ],
         "CVE-2023-52880": [
@@ -55932,6 +56522,13 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p9?one_file=true"
             },
             {
+                "date": "2025-04-11",
+                "def_id": "oval:org.altlinux.errata:def:202417905",
+                "title": "ALT-PU-2024-17905: package `kernel-image-un-def` update to version 6.1.90-alt1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
+            },
+            {
                 "date": "2024-05-10",
                 "def_id": "oval:org.altlinux.errata:def:20247511",
                 "title": "ALT-PU-2024-7511: package `kernel-image-std-def` update to version 5.10.216-alt1",
@@ -55942,13 +56539,6 @@
                 "date": "2024-04-20",
                 "def_id": "oval:org.altlinux.errata:def:202418077",
                 "title": "ALT-PU-2024-18077: package `kernel-image-rt` update to version 5.10.215-alt1.rt107",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
-            },
-            {
-                "date": "2025-04-11",
-                "def_id": "oval:org.altlinux.errata:def:202417905",
-                "title": "ALT-PU-2024-17905: package `kernel-image-un-def` update to version 6.1.90-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p10?one_file=true"
             },
@@ -56244,16 +56834,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -56358,16 +56948,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -56528,16 +57118,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -68864,16 +69454,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-01",
-                "def_id": "oval:org.altlinux.errata:def:20244263",
-                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
+                "date": "2023-11-07",
+                "def_id": "oval:org.altlinux.errata:def:20237004",
+                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2023-11-07",
-                "def_id": "oval:org.altlinux.errata:def:20237004",
-                "title": "ALT-PU-2023-7004: package `kernel-image-pine` update to version 6.6.0-alt1",
+                "date": "2024-04-01",
+                "def_id": "oval:org.altlinux.errata:def:20244263",
+                "title": "ALT-PU-2024-4263: package `kernel-image-rpi-un` update to version 6.1.77-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -73155,6 +73745,13 @@
             },
             {
                 "date": "2023-12-22",
+                "def_id": "oval:org.altlinux.errata:def:20238225",
+                "title": "ALT-PU-2023-8225: package `postgresql14` update to version 14.10-alt0.p10.1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
+            },
+            {
+                "date": "2023-12-22",
                 "def_id": "oval:org.altlinux.errata:def:20238222",
                 "title": "ALT-PU-2023-8222: package `postgresql15` update to version 15.5-alt0.c10.1",
                 "type": "altlinux",
@@ -73164,13 +73761,6 @@
                 "date": "2023-12-22",
                 "def_id": "oval:org.altlinux.errata:def:20238221",
                 "title": "ALT-PU-2023-8221: package `postgresql12` update to version 12.17-alt0.p10.1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
-            },
-            {
-                "date": "2023-12-22",
-                "def_id": "oval:org.altlinux.errata:def:20238225",
-                "title": "ALT-PU-2023-8225: package `postgresql14` update to version 14.10-alt0.p10.1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -74438,6 +75028,13 @@
             },
             {
                 "date": "2023-12-22",
+                "def_id": "oval:org.altlinux.errata:def:20238225",
+                "title": "ALT-PU-2023-8225: package `postgresql14` update to version 14.10-alt0.p10.1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
+            },
+            {
+                "date": "2023-12-22",
                 "def_id": "oval:org.altlinux.errata:def:20238222",
                 "title": "ALT-PU-2023-8222: package `postgresql15` update to version 15.5-alt0.c10.1",
                 "type": "altlinux",
@@ -74447,13 +75044,6 @@
                 "date": "2023-12-22",
                 "def_id": "oval:org.altlinux.errata:def:20238221",
                 "title": "ALT-PU-2023-8221: package `postgresql12` update to version 12.17-alt0.p10.1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
-            },
-            {
-                "date": "2023-12-22",
-                "def_id": "oval:org.altlinux.errata:def:20238225",
-                "title": "ALT-PU-2023-8225: package `postgresql14` update to version 14.10-alt0.p10.1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -75518,6 +76108,13 @@
             },
             {
                 "date": "2023-12-22",
+                "def_id": "oval:org.altlinux.errata:def:20238225",
+                "title": "ALT-PU-2023-8225: package `postgresql14` update to version 14.10-alt0.p10.1",
+                "type": "altlinux",
+                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
+            },
+            {
+                "date": "2023-12-22",
                 "def_id": "oval:org.altlinux.errata:def:20238222",
                 "title": "ALT-PU-2023-8222: package `postgresql15` update to version 15.5-alt0.c10.1",
                 "type": "altlinux",
@@ -75527,13 +76124,6 @@
                 "date": "2023-12-22",
                 "def_id": "oval:org.altlinux.errata:def:20238221",
                 "title": "ALT-PU-2023-8221: package `postgresql12` update to version 12.17-alt0.p10.1",
-                "type": "altlinux",
-                "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
-            },
-            {
-                "date": "2023-12-22",
-                "def_id": "oval:org.altlinux.errata:def:20238225",
-                "title": "ALT-PU-2023-8225: package `postgresql14` update to version 14.10-alt0.p10.1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/c10f1?one_file=true"
             },
@@ -76691,16 +77281,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -77323,16 +77913,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -78311,16 +78901,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -79703,16 +80293,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-02-07",
-                "def_id": "oval:org.altlinux.errata:def:20241921",
-                "title": "ALT-PU-2024-1921: package `kernel-image-un-def` update to version 6.6.15-alt1",
+                "date": "2024-02-06",
+                "def_id": "oval:org.altlinux.errata:def:20241865",
+                "title": "ALT-PU-2024-1865: package `kernel-image-mp` update to version 6.6.16-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-02-06",
-                "def_id": "oval:org.altlinux.errata:def:20241865",
-                "title": "ALT-PU-2024-1865: package `kernel-image-mp` update to version 6.6.16-alt1",
+                "date": "2024-02-07",
+                "def_id": "oval:org.altlinux.errata:def:20241921",
+                "title": "ALT-PU-2024-1921: package `kernel-image-un-def` update to version 6.6.15-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -79724,16 +80314,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-02-07",
-                "def_id": "oval:org.altlinux.errata:def:20241921",
-                "title": "ALT-PU-2024-1921: package `kernel-image-un-def` update to version 6.6.15-alt1",
+                "date": "2024-02-06",
+                "def_id": "oval:org.altlinux.errata:def:20241865",
+                "title": "ALT-PU-2024-1865: package `kernel-image-mp` update to version 6.6.16-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-02-06",
-                "def_id": "oval:org.altlinux.errata:def:20241865",
-                "title": "ALT-PU-2024-1865: package `kernel-image-mp` update to version 6.6.16-alt1",
+                "date": "2024-02-07",
+                "def_id": "oval:org.altlinux.errata:def:20241921",
+                "title": "ALT-PU-2024-1921: package `kernel-image-un-def` update to version 6.6.15-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -82099,9 +82689,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-03-01",
-                "def_id": "oval:org.altlinux.errata:def:202418465",
-                "title": "ALT-PU-2024-18465: package `kernel-image-un-def` update to version 6.6.19-alt1",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -82120,9 +82710,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-03-01",
+                "def_id": "oval:org.altlinux.errata:def:202418465",
+                "title": "ALT-PU-2024-18465: package `kernel-image-un-def` update to version 6.6.19-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/p11?one_file=true"
             },
@@ -82169,9 +82759,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-03-01",
-                "def_id": "oval:org.altlinux.errata:def:202418465",
-                "title": "ALT-PU-2024-18465: package `kernel-image-un-def` update to version 6.6.19-alt1",
+                "date": "2024-04-22",
+                "def_id": "oval:org.altlinux.errata:def:20246818",
+                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -82190,9 +82780,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-04-22",
-                "def_id": "oval:org.altlinux.errata:def:20246818",
-                "title": "ALT-PU-2024-6818: package `kernel-image-rpi-un` update to version 6.6.23-alt1",
+                "date": "2024-03-01",
+                "def_id": "oval:org.altlinux.errata:def:202418465",
+                "title": "ALT-PU-2024-18465: package `kernel-image-un-def` update to version 6.6.19-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -82926,9 +83516,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-08-06",
-                "def_id": "oval:org.altlinux.errata:def:202410786",
-                "title": "ALT-PU-2024-10786: package `kernel-image-pine` update to version 6.10.3-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -82940,9 +83530,9 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-08-06",
+                "def_id": "oval:org.altlinux.errata:def:202410786",
+                "title": "ALT-PU-2024-10786: package `kernel-image-pine` update to version 6.10.3-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
@@ -83614,16 +84204,16 @@
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-08-06",
-                "def_id": "oval:org.altlinux.errata:def:202410786",
-                "title": "ALT-PU-2024-10786: package `kernel-image-pine` update to version 6.10.3-alt1",
+                "date": "2024-12-13",
+                "def_id": "oval:org.altlinux.errata:def:202418268",
+                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
             {
-                "date": "2024-12-13",
-                "def_id": "oval:org.altlinux.errata:def:202418268",
-                "title": "ALT-PU-2024-18268: package `kernel-image-rt` update to version 6.12.4-alt2",
+                "date": "2024-08-06",
+                "def_id": "oval:org.altlinux.errata:def:202410786",
+                "title": "ALT-PU-2024-10786: package `kernel-image-pine` update to version 6.10.3-alt1",
                 "type": "altlinux",
                 "url": "https://rdb.altlinux.org/api/errata/export/oval/sisyphus?one_file=true"
             },
