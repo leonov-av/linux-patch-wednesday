@@ -12,7 +12,7 @@ If Microsoft Patch Tuesday occurs every second Tuesday of the month, then Linux 
 
 | Year | Month | Bulletin | Status | CVEs |
 | --- | --- | --- | --- | --- |
-| 2026| December | [2026-12-16.json](https://github.com/leonov-av/linux-patch-wednesday/blob/main/bulletins/2026-12-16.json) | In Work | 5365 |
+| 2026| December | [2026-12-16.json](https://github.com/leonov-av/linux-patch-wednesday/blob/main/bulletins/2026-12-16.json) | In Work | 5687 |
 | 2026| November | [2026-11-18.json](https://github.com/leonov-av/linux-patch-wednesday/blob/main/bulletins/2026-11-18.json) | Released | 2973 |
 | 2026| October | [2026-10-21.json](https://github.com/leonov-av/linux-patch-wednesday/blob/main/bulletins/2026-10-21.json) | Released | 4992 |
 | 2026| September | [2026-09-16.json](https://github.com/leonov-av/linux-patch-wednesday/blob/main/bulletins/2026-09-16.json) | Released | 2693 |
